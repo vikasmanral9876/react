@@ -1,15 +1,4 @@
-const App = () => {
-  return (
-    <>
-      <div id="dad">
-        <h1 id="child1">App</h1>
-        <h3 id="child2">Hello</h3>
-      </div>
-      <div id="chaha">
-
-      </div>
-    </>
-  );
-};
-
+function App() {
+  return 'hello'
+}
 export default App;
